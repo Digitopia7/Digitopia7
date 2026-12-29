@@ -1,7 +1,7 @@
 <!-- ============ BANNER ============ -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:2ee6a8,50:3b82f6,100:8b5cf6&height=200&section=header&text=Digitopia&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Systems%20%26%20Product&descAlignY=58&descSize=16&animation=fadeIn"
+    src="https://raw.githubusercontent.com/Digitopia7/Digitopia7/main/banner.png"
     width="100%"
     alt="Digitopia banner"
   />
@@ -49,12 +49,12 @@
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Digitopia7&show_icons=true&theme=dark&bg_color=070a0f&title_color=2ee6a8&text_color=e8eef5&icon_color=8b5cf6&border_color=1f2933&include_all_commits=true&count_private=true&rank_icon=github"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Digitopia7&theme=dark"
     height="180"
     alt="GitHub stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Digitopia7&layout=compact&theme=dark&bg_color=070a0f&title_color=2ee6a8&text_color=e8eef5&border_color=1f2933&langs_count=8"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Digitopia7&theme=dark"
     height="180"
     alt="Top languages"
   />
@@ -70,17 +70,6 @@
   />
 
 </div>
-
-<div align="center">
-
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=Digitopia7&theme=darkhub&no-bg=true&no-frame=true&column=7&margin-w=8&margin-h=8"
-    alt="GitHub trophies"
-  />
-
-</div>
-
-<br/>
 
 <!-- ============ ACTIVITY GRAPH ============ -->
 <h2 align="center">Contribution Activity</h2>
@@ -134,11 +123,3 @@
 <br/>
 -->
 
-<!-- ============ FOOTER ============ -->
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:3b82f6,100:2ee6a8&height=120&section=footer&text=Building%20systems%20that%20last&fontSize=22&fontColor=ffffff&fontAlignY=70"
-    width="100%"
-    alt="Footer"
-  />
-</div>
